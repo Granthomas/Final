@@ -1,0 +1,240 @@
+   * {
+  margin: 0; padding: 0; border: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(247, 209, 186) ;
+}
+div.container {
+     
+      width: 100%;
+      margin: 0 auto 0 auto;
+    }
+html {
+  scroll-behavior: smooth;
+}
+
+html, body, .page {
+  height: auto;
+  min-height: 100vh;
+}
+
+p {
+  margin: 15px 0;
+}
+.page#one p {
+  color: #f36805;
+}
+
+
+#menu {
+  background-color: rgb(247, 209, 186);
+  color: chocolate;
+  padding: 0 1em;
+  top: 0em;
+  width: 100%;
+  display: flex;
+  height: 20px;
+  padding-top: 2em;
+  flex-direction: row-reverse;
+  
+  
+}
+
+#menu a, #menu a:link, #menu a:visited, #menu a:hover, #menu a:active {
+  color: #f57214;
+  text-decoration: none;
+  display: inline-block;
+  padding: 0 1em;
+  border-right:;
+}
+
+
+
+
+.right {
+  position: absolute;
+  right: 100px;
+}
+h1 {
+  font-size: 3em;
+  padding-top: 1.8em;
+  text-align: left;
+  font-weight: lighter;
+  color: rgb(222, 32, 32);
+  padding-left: 2em;
+}
+h1 , a{ color: rgb(246, 103, 1);}
+h2 {
+  font-size: 3em;
+  padding-bottom:2em;
+  text-align: middle;
+  font-weight: lighter;
+  color: rgb(246, 103, 1);
+  padding-left: 2em;
+  padding-top: 3em;
+}
+h3{
+  font-size: 3em;
+  color: rgb(246, 103, 1);
+}
+header {padding-top: 10px;
+  height: 2em;
+  position: relative;
+}
+
+#one { background-color:rgba(247, 209, 186, 0.898) ;}
+#two { background-color: rgba(247, 209, 186, 0.898);}
+#three { background-color:rgba(247, 209, 186, 0.898) ;}
+#four { background-color: rgba(247, 209, 186, 0.898);}
+
+.hero img {
+  width: 100%;
+  padding: left 0;
+  padding-right: 0;
+}
+
+#menu ul {
+  display: flex;
+  list-style: none;
+}
+#menu ul li{
+  width: 40%;
+  border-right: 1px solid black;
+  padding-left: 10px;
+}
+#menu ul li.home {
+
+}
+#menu ul li.end{
+  border: none;
+}
+#menu {flex-direction: row-reverse;}
+ul li{ 
+  width: 40%;
+  list-style: none;
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding-left: 4em;
+  padding-right: 6em;
+  margin-bottom: 1em;
+}
+
+aside img{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+aside img{
+  width: 110%;
+  display:flex;
+  justify-content: space-between;
+    }
+div.container {
+  width: 100%;
+  background-color:rgba(247, 209, 186, 0.898) ;
+}
+.alt{
+  width: 50%;
+}
+.banner-container{
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+.banner-container img{
+  width: 100%;
+  height: auto;
+  display: block;
+  padding-top: 4em;
+}
+.button{
+  position: absolute;
+  top: 50%;
+  left: 30%;
+  transform: translate(-50%,-50%);
+  background-color: rgba(94, 151, 129, 0);
+  color: rgba(247, 209, 186, 0.898);
+  padding: 0px,15px;
+  text-decoration: none;
+  border-radius: 5px;
+  border: 5px solid rgba(247, 209, 186, 0.898);
+  font-size: 60px;
+  cursor: pointer;
+
+}
+.button:hover{
+background-color: ;
+}
+p{padding-left: 1.5em;
+font-size: 3em;}
+
+ 
+#menu {
+  display: flex;
+  height: 30px;
+  padding-top: 1em;
+}
+.slideshow{
+margin-top: 50px;
+display : flex;
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: center;
+padding-left: 20px;
+padding-right: 5em;
+
+}
+.slideshow a{
+  flex-basis: auto;
+  padding-left: 30px;
+}
+@media screen and (max-width: 800px){
+
+}
+@media screen and (max-width:600px){
+
+}
+
+.container{
+  height: 400px;
+  background-color: rgba(247, 209, 186, 0.898) ;
+}
+.topSpace{
+  margin-top: 75px;
+}
+#a.logo{height: 1em;
+}
+.nav-item{color:#f36805}
+
+div.images ul li a{
+  display: inline-flex;
+  flex-direction:flex-wrap;
+  width: 90%;
+  justify-content:space-between center;
+}
+.coffee-button{
+  position: absolute;
+  top: 50%;
+  left: 30%;
+  transform: translate(-50%,-50%);
+  background-color: rgba(94, 151, 129, 0);
+  color: rgba(247, 209, 186, 0.898);
+  padding: 0px,15px;
+  text-decoration: none;
+  border-radius: 5px;
+  border: 5px solid rgba(247, 209, 186, 0.898);
+  font-size: 60px;
+  cursor: pointer;
+}
+.img-container{
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+.img-container img{
+  width: 100%;
+  height: auto;
+  display: block;
+  padding-top:;
+  ;
+}
